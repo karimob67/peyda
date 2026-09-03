@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>پیدا | خرید و فروش آسان</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#f8faf9;color:#17212b;font-family:Tahoma,"Vazirmatn",Arial,sans-serif}
+body{min-height:100vh}.app{max-width:980px;margin:auto;background:#fff;min-height:100vh;padding-bottom:92px}
+button,input,select{font:inherit}button{cursor:pointer;border:0}
+.top{display:flex;align-items:center;gap:18px;padding:18px 24px;border-bottom:1px solid #eee;background:#fff;position:sticky;top:0;z-index:20}
+.logo{display:flex;align-items:center;gap:8px;min-width:160px}.mark{width:52px;height:52px;border-radius:50% 50% 48% 12%;background:linear-gradient(135deg,#79dc35,#00a56b);position:relative}
+.mark:after{content:"🤝";position:absolute;inset:0;display:grid;place-items:center;font-size:26px;filter:grayscale(1) brightness(0) invert(1)}
+.brand b{display:block;font-size:27px;letter-spacing:-1px}.brand small{font-size:12px}
+.search{height:58px;border:1px solid #e2e6e4;border-radius:32px;display:flex;align-items:center;padding:0 20px;flex:1;color:#7d8588;box-shadow:0 2px 8px #00000005}
+.search span{font-size:27px;margin-left:12px}.search input{border:0;outline:0;width:100%;font-size:16px}
+.green{background:#08a45c;color:white;border-radius:30px;padding:15px 24px;font-weight:bold}.post{white-space:nowrap;font-size:16px}
+.cats{display:flex;gap:12px;overflow:auto;padding:18px 22px 12px;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
+.cat{min-width:82px;text-align:center;font-size:13px;white-space:nowrap}.cat .round{width:70px;height:70px;border-radius:50%;border:2px solid #ef7b91;background:#fff;margin:auto auto 7px;display:grid;place-items:center;font-size:34px;box-shadow:0 2px 7px #00000008}
+.cat:first-child .round{border-color:#ddd;color:#09a55c;font-size:38px}
+.hero{margin:8px 24px 22px;border-radius:18px;overflow:hidden;min-height:190px;background:linear-gradient(120deg,#006d43,#0fa867 55%,#057f50);color:white;display:flex;align-items:center;position:relative;padding:25px 42px}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:#ffffff12}.hero:before{width:260px;height:260px;left:260px;top:-150px}.hero:after{width:230px;height:230px;left:410px;bottom:-160px}
+.heroText{position:relative;z-index:2}.hero h1{font-size:37px;margin:0 0 8px}.hero p{margin:0 0 18px;font-size:16px}.hero .white{background:#fff;color:#07844e;padding:12px 27px;border-radius:24px;font-weight:bold}
+.products{position:absolute;left:30px;right:48%;height:170px;display:flex;align-items:center;justify-content:center;gap:3px;font-size:75px;z-index:1}
+.aiBadge{position:absolute;right:20px;top:15px;background:#064f36;color:#fff;border:1px solid #53c790;border-radius:25px;padding:8px 15px;z-index:3}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:0 24px}.tile{border:1px solid #e5e9e7;border-radius:16px;min-height:135px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;font-size:15px;box-shadow:0 2px 9px #00000004}.tile .ico{font-size:54px;margin-bottom:8px}
+.filters{display:grid;grid-template-columns:1fr 1.3fr 1.2fr 1fr;gap:0;margin:24px;border:1px solid #e3e8e5;border-radius:17px;overflow:hidden;box-shadow:0 2px 8px #00000006}.filter{padding:16px;text-align:center;border-left:1px solid #eee;background:#fff}.filter:last-child{border-left:0}.filter.ai{color:#078c55;border:2px solid #0aa661;font-weight:bold}
+.aiRow{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 24px 20px}.aiCard{border:1px solid #bfe8d3;border-radius:18px;background:linear-gradient(145deg,#f5fffa,#fff);padding:20px;min-height:145px;position:relative;overflow:hidden}.aiCard h3{margin:0 0 8px;font-size:20px}.aiCard p{color:#697373;font-size:13px;line-height:1.8;margin:0 0 12px}.aiCard button{background:#079d5a;color:#fff;border-radius:24px;padding:10px 22px;font-weight:bold}.aiPic{position:absolute;left:18px;top:18px;font-size:70px;opacity:.9}
+.sectionTitle{display:flex;justify-content:space-between;align-items:center;padding:0 24px 12px;font-size:17px;font-weight:bold}.sectionTitle a{color:#079d5a;font-size:13px}
+.list{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:0 24px}.card{border:1px solid #e3e8e5;border-radius:15px;overflow:hidden;background:#fff}.photo{height:135px;display:grid;place-items:center;font-size:72px;background:linear-gradient(145deg,#f2f5f3,#fff)}.cardBody{padding:10px}.cardBody b{font-size:13px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.muted{font-size:11px;color:#89918f;margin-top:6px}.price{font-size:13px;color:#079d5a;font-weight:bold;margin-top:7px}
+.bottom{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);width:min(932px,calc(100% - 20px));height:72px;border:1px solid #e0e6e3;border-radius:25px;background:#fff;box-shadow:0 4px 20px #0002;display:grid;grid-template-columns:repeat(5,1fr);z-index:30}.nav{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#65706e;font-size:12px;gap:3px}.nav i{font-style:normal;font-size:25px}.nav.active{color:#079d5a;font-weight:bold}.plus{width:58px;height:58px;border-radius:50%;background:#079d5a;color:#fff;font-size:40px;line-height:1;box-shadow:0 4px 10px #079d5a55;margin-top:-15px;border:5px solid #fff}
+.modal{display:none;position:fixed;inset:0;background:#0008;z-index:50;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modalBox{width:min(620px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:24px;padding:24px}.modalHead{display:flex;justify-content:space-between;align-items:center}.close{background:#eef2f0;border-radius:50%;width:38px;height:38px;font-size:20px}.formGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.field{border:1px solid #ddd;border-radius:13px;padding:12px}.field.full{grid-column:1/-1}.field label{display:block;font-size:12px;color:#777;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:0;outline:0;background:transparent}.preview{margin-top:16px;border-radius:18px;padding:20px;color:#fff;background:linear-gradient(120deg,#006d43,#0fa867);min-height:150px}.preview h2{margin:0 0 10px}.actions{display:flex;gap:10px;margin-top:16px}.actions button{flex:1;padding:13px;border-radius:24px}.primary{background:#079d5a;color:#fff}.secondary{background:#eef3f0;color:#176044}
+.toast{position:fixed;bottom:95px;left:50%;transform:translateX(-50%) translateY(20px);opacity:0;background:#17212b;color:#fff;padding:12px 20px;border-radius:25px;transition:.25s;z-index:70}.toast.show{opacity:1;transform:translateX(-50%)}
+@media(max-width:700px){.app{max-width:100%}.top{padding:12px;gap:8px}.logo{min-width:auto}.brand b{font-size:21px}.brand small{font-size:9px}.mark{width:43px;height:43px}.search{height:48px}.post{padding:12px 14px;font-size:13px}.cats{padding-right:12px}.hero{margin:7px 12px 16px;padding:25px 20px;min-height:170px}.hero h1{font-size:28px}.products{left:0;right:42%;font-size:52px}.grid{grid-template-columns:repeat(5,1fr);gap:7px;padding:0 12px}.tile{min-height:100px;font-size:11px}.tile .ico{font-size:39px}.filters{margin:16px 12px}.filter{font-size:11px;padding:13px 5px}.aiRow{padding:0 12px 16px;grid-template-columns:1fr 1fr}.aiCard{min-height:180px;padding:14px}.aiPic{position:static;float:left}.list{grid-template-columns:repeat(2,1fr);padding:0 12px}.sectionTitle{padding:0 12px 10px}.photo{height:125px}.bottom{bottom:4px}.modalBox{padding:18px}.formGrid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+  <div class="logo"><div class="mark"></div><div class="brand"><b>پیدا</b><small>خرید و فروش آسان</small></div></div>
+  <div class="search"><span>⌕</span><input id="search" placeholder="جستجو در پیدا ..." oninput="smartSearch(this.value)"></div>
+  <button class="green post" onclick="openAI()">＋ ثبت آگهی</button>
+</header>
+
+<div class="cats">
+  <div class="cat"><div class="round">＋</div>افزودن استوری</div>
+  <div class="cat"><div class="round">🏠</div>املاک</div><div class="cat"><div class="round">🚘</div>خودرو</div>
+  <div class="cat"><div class="round">📱</div>موبایل</div><div class="cat"><div class="round">🧺</div>لوازم خانگی</div>
+  <div class="cat"><div class="round">👕</div>مد و لباس</div><div class="cat"><div class="round">🏋️</div>ورزش</div>
+  <div class="cat"><div class="round">✈️</div>سفر و گردشگری</div><div class="cat"><div class="round">💄</div>زیبایی</div><div class="cat"><div class="round">🐱</div>حیوانات</div>
+</div>
+
+<section class="hero">
+  <div class="aiBadge">✦ هوش مصنوعی</div>
+  <div class="heroText"><h1>آگهی ویژه</h1><p>دیده شوید، سریع‌تر فروش دهید!</p><button class="white" onclick="openAI()">مشاهده و ثبت</button></div>
+  <div class="products">📱 🛋️ 🚗</div>
+</section>
+
+<section class="grid">
+  <div class="tile"><div class="ico">🚘</div>خودرو</div><div class="tile"><div class="ico">📱</div>موبایل</div>
+  <div class="tile"><div class="ico">🧺</div>لوازم خانگی</div><div class="tile"><div class="ico">👕</div>مد و لباس</div><div class="tile"><div class="ico">🏠</div>املاک</div>
+  <div class="tile"><div class="ico">👜</div>لوازم شخصی</div><div class="tile"><div class="ico">🏋️</div>ورزش و سرگرمی</div>
+  <div class="tile"><div class="ico">💼</div>کسب و کار</div><div class="tile"><div class="ico">🛠️</div>خدمات</div><div class="tile"><div class="ico">🏗️</div>ساختمان</div>
+</section>
+
+<div class="filters">
+  <button class="filter">⌄ شهر　⌖</button><button class="filter">⌄ دسته‌بندی‌ها　▦</button>
+  <button class="filter ai" onclick="smartFilter()">✦ AI فیلتر هوشمند</button><button class="filter">☷ فیلتر</button>
+</div>
+
+<section class="aiRow">
+  <div class="aiCard"><h3>طراحی آگهی با هوش مصنوعی</h3><p>عکس و مشخصات محصول را بدهید؛ ما برایتان بنر تبلیغاتی حرفه‌ای طراحی می‌کنیم.</p><button onclick="openAI()">طراحی آگهی</button><div class="aiPic">🪑</div></div>
+  <div class="aiCard"><h3>فیلتر هوشمند آگهی‌ها</h3><p>با هوش مصنوعی، دقیقاً آگهی مورد نظر خود را پیدا کنید.</p><button onclick="smartFilter()">جستجوی هوشمند</button><div class="aiPic">🔎</div></div>
+</section>
+
+<div class="sectionTitle"><span>آگهی‌های نزدیک شما</span><a href="#" onclick="showToast('همه آگهی‌ها نمایش داده شد')">مشاهده همه ‹</a></div>
+<section class="list" id="list">
+  <article class="card"><div class="photo">🛋️</div><div class="cardBody"><b>مبل راحتی ۷ نفره</b><div class="muted">تهران، سعادت آباد</div><div class="price">۱۸,۵۰۰,۰۰۰ تومان</div></div></article>
+  <article class="card"><div class="photo">📱</div><div class="cardBody"><b>iPhone 13 Pro Max</b><div class="muted">تهران، پاسداران</div><div class="price">۴۳,۰۰۰,۰۰۰ تومان</div></div></article>
+  <article class="card"><div class="photo">🚗</div><div class="cardBody"><b>پژو ۲۰۷ دنده‌ای</b><div class="muted">تهران، شهرک غرب</div><div class="price">۳۱۵,۰۰۰,۰۰۰ تومان</div></div></article>
+  <article class="card"><div class="photo">🧺</div><div class="cardBody"><b>ماشین لباسشویی</b><div class="muted">تهران، پیروزی</div><div class="price">۲۴,۵۰۰,۰۰۰ تومان</div></div></article>
+  <article class="card"><div class="photo">🚲</div><div class="cardBody"><b>دوچرخه کوهستان</b><div class="muted">تهران، اکباتان</div><div class="price">۹,۸۰۰,۰۰۰ تومان</div></div></article>
+</section>
+</div>
+
+<nav class="bottom">
+  <div class="nav"><i>◉</i>پروفایل</div><div class="nav"><i>💬</i>پیام‌ها</div>
+  <div class="nav"><button class="plus" onclick="openAI()">+</button><span>ثبت آگهی</span></div>
+  <div class="nav"><i>▦</i>دسته‌بندی‌ها</div><div class="nav active"><i>⌂</i>خانه</div>
+</nav>
+
+<div class="modal" id="modal">
+  <div class="modalBox">
+    <div class="modalHead"><h2>✦ طراحی آگهی با هوش مصنوعی</h2><button class="close" onclick="closeAI()">×</button></div>
+    <p style="color:#697373;font-size:13px">عکس و مشخصات را وارد کنید؛ پیش‌نمایش بنر تبلیغاتی در لحظه ساخته می‌شود.</p>
+    <div class="formGrid">
+      <div class="field"><label>عنوان آگهی</label><input id="title" value="مبل راحتی مدرن"></div>
+      <div class="field"><label>قیمت</label><input id="price" value="۱۸,۵۰۰,۰۰۰ تومان"></div>
+      <div class="field"><label>دسته‌بندی</label><select><option>لوازم شخصی</option><option>املاک</option><option>خودرو</option><option>موبایل</option></select></div>
+      <div class="field"><label>شهر</label><input value="تهران"></div>
+      <div class="field full"><label>توضیحات</label><textarea id="desc" rows="3">مبل راحتی با کیفیت عالی، تمیز و آماده فروش</textarea></div>
+    </div>
+    <div class="preview" id="preview"><h2 id="pvTitle">مبل راحتی مدرن</h2><div id="pvDesc">مبل راحتی با کیفیت عالی، تمیز و آماده فروش</div><strong id="pvPrice" style="display:block;margin-top:18px">۱۸,۵۰۰,۰۰۰ تومان</strong></div>
+    <div class="actions"><button class="secondary" onclick="generateBanner()">✦ ساخت بنر با AI</button><button class="primary" onclick="publish()">ثبت آگهی ویژه</button></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const modal=document.getElementById('modal');
+function openAI(){modal.classList.add('open')}
+function closeAI(){modal.classList.remove('open')}
+modal.addEventListener('click',e=>{if(e.target===modal)closeAI()});
+function generateBanner(){
+  const t=document.getElementById('title').value||'آگهی جدید';
+  const d=document.getElementById('desc').value||'توضیحات آگهی';
+  const p=document.getElementById('price').value||'تماس بگیرید';
+  document.getElementById('pvTitle').textContent=t;document.getElementById('pvDesc').textContent=d;document.getElementById('pvPrice').textContent=p;
+  showToast('بنر تبلیغاتی با هوش مصنوعی آماده شد ✦');
+}
+function publish(){generateBanner();showToast('آگهی ویژه با موفقیت آماده ثبت شد');setTimeout(closeAI,900)}
+function smartFilter(){showToast('فیلتر هوشمند AI فعال شد؛ نتایج بر اساس نیاز شما مرتب می‌شوند.')}
+function smartSearch(v){if(v.trim())showToast('جستجوی هوشمند برای «'+v+'» فعال شد')}
+let timer;function showToast(t){clearTimeout(timer);const x=document.getElementById('toast');x.textContent=t;x.classList.add('show');timer=setTimeout(()=>x.classList.remove('show'),2200)}
+</script>
+</body>
+</html>
